@@ -17,3 +17,6 @@ cd TopBlogger/api
 npm start
 ```
 
+## Development
+
+We will be using [bluebird](https://github.com/petkaantonov/bluebird) whenever promises are required and mocha for testing. You will need to submit mocha tests to cover your with each submission.
