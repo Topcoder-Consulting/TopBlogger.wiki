@@ -2,7 +2,7 @@ We will be building the API using the github issues. I'll be adding all of the w
 
 **Make sure you update frequently (after submitting a pull request) from the master repo to ensure you have the latest code.**
 
-The Swagger API definition file is located [here](https://github.com/topcoderinc/TopBlogger/blob/master/swagger.yaml). Simply paste the contents into the [Swagger Editor](http://editor.swagger.io/) to get started.
+Each issue corresponds to a route defined in the Swagger API definition. To view the API documentation, simply paste [this file](https://github.com/topcoderinc/TopBlogger/blob/master/swagger.yaml) into the [Swagger Editor](http://editor.swagger.io/).
 
 ## Requirements
 
