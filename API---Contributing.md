@@ -17,6 +17,30 @@ cd TopBlogger/api
 npm start
 ```
 
+## Authentication
+
+The first thing you need to do is register a new user. To do so navigate to http://localhost:3000/register and fill all fields. After the registration is complete you need to login. Go to /login and provide your credentials. If success then you will see your JWT which can be used to access /api endpoints.
+Make a request to an endpoint that requires authentications you must include the JWT to in the header.  You can test by doing a GET to `/api/secret` including the 'Authorization: JWT <token>' header which should display a success message.
+
+To add authorization for a route, simply add `AuthChecker` to the route like below:
+
+```
+/* API endpoint which require auth. */
+router.get('/secret', AuthChecker, function (req, res) {
+    res.json({
+        version: 1.0
+    });
+});
+```
+
+During development you may want to disable the authentication requirement but remember to add it back and test for it.
+
+## Testing
+
+```
+npm test
+```
+
 ## Development
 
 We will be using [bluebird](https://github.com/petkaantonov/bluebird) whenever promises are required and mocha for testing. You will need to submit mocha tests to cover your with each submission. Each API call should handle errors and return proper HTTP response codes.
