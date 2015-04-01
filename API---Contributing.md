@@ -48,3 +48,7 @@ npm test
 ## Development
 
 We will be using [bluebird](https://github.com/petkaantonov/bluebird) whenever promises are required and mocha for testing. You will need to submit mocha tests to cover your with each submission. Each API call should handle errors and return proper HTTP response codes.
+
+## Questions??
+
+Post them on the individual github issues or if they are general in nature the topcoder board.
