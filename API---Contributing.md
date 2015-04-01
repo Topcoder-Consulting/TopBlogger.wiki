@@ -52,3 +52,7 @@ We will be using [bluebird](https://github.com/petkaantonov/bluebird) whenever p
 ## Questions??
 
 Post them on the individual github issues or if they are general in nature the topcoder board.
+
+## Payments
+
+When all issues are closed for the API build we will total up the amount for each member's issues implemented and pay through topcoder as usual.
