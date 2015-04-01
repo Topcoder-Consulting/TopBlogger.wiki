@@ -24,7 +24,7 @@ Feel free to make any necessary model changes but ensure they don't negatively i
 ## Authentication
 
 The first thing you need to do is register a new user. To do so navigate to http://localhost:3000/register and fill all fields. After the registration is complete you need to login. Go to /login and provide your credentials. If success then you will see your JWT which can be used to access /api endpoints.
-Make a request to an endpoint that requires authentications you must include the JWT to in the header.  You can test by doing a GET to `/api/secret` including the 'Authorization: JWT <token>' header which should display a success message.
+Make a request to an endpoint that requires authentications you must include the JWT to in the header.  You can test by doing a GET to `/api/secret` including the 'Authorization: JWT [token]' header which should display a success message.
 
 To add authorization for a route, simply add `AuthChecker` to the route like below:
 
