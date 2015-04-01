@@ -17,6 +17,10 @@ cd TopBlogger/api
 npm start
 ```
 
+## Models
+
+Feel free to make any necessary model changes but ensure they don't negatively impact any other code. 
+
 ## Authentication
 
 The first thing you need to do is register a new user. To do so navigate to http://localhost:3000/register and fill all fields. After the registration is complete you need to login. Go to /login and provide your credentials. If success then you will see your JWT which can be used to access /api endpoints.
