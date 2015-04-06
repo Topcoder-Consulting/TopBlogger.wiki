@@ -41,6 +41,8 @@ During development you may want to disable the authentication requirement but re
 
 ## Testing
 
+Make sure you run /tmp/load to load all of the mock objects that is needed for testing.
+
 ```
 npm test
 ```
